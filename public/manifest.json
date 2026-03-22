@@ -1,0 +1,8 @@
+{
+  "name": "餐谋长",
+  "short_name": "餐谋长",
+  "description": "餐厅老板的智能菜单规划工具",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#ffffff"
+}
